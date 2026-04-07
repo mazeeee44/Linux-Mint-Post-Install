@@ -36,9 +36,9 @@ A **safe, automated, and interactive post-install script** for Linux Mint and ot
 ```bash
 git clone https://github.com/mazeeee44/Linux-Mint-Post-Install.git
 cd linux-mint-postinstall
-```bash
+
 Make the script executable
 chmod +x install.sh
-```bash
+
 Run the script
 ./install.sh
