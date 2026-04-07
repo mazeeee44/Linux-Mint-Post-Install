@@ -1,4 +1,4 @@
-# Linux Mint Post-Install Setup 🚀
+# Linux Mint Post-Install Setup
 
 ![License](https://img.shields.io/badge/License-MIT-green) ![Platform](https://img.shields.io/badge/Platform-Linux-green)
 
@@ -13,9 +13,6 @@ A **safe, automated, and interactive post-install script** for Linux Mint and ot
 - ✅ **Performance tools**: ZRAM, TLP, Powertop, EarlyOOM, thermald  
 - ✅ **Security enhancements**: UFW firewall, Fail2Ban, RKHunter  
 - ✅ **Extra repos & Flatpak support**  
-- ✅ **Interactive menu** with checkboxes (choose what to install)  
-- ✅ **Logging**: Saves output to `~/mint-setup.log`  
-- ✅ **Safe**: Stops on errors to prevent broken installs  
 
 ---
 
@@ -37,8 +34,8 @@ A **safe, automated, and interactive post-install script** for Linux Mint and ot
 git clone https://github.com/mazeeee44/Linux-Mint-Post-Install.git
 cd linux-mint-postinstall
 
-Make the script executable
+### 2. Make the script executable
 chmod +x install.sh
 
-Run the script
+### 3.Run the script
 ./install.sh
